@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <script src="https://cdn.tailwindcss.com"></script>
+    <title>Formulaire</title>
+</head>
+<body>
+    <main>
+        <h1 class="text-black text-2xl font-semibold text-center">Exemple de formulaire</h1>
+        <form  class="bg-black max-w-sm h-auto mx-auto text-center m-10 py-10">
+
+
+            <input class="p-2 w-64 bg-stone-800 text-white border border-transparent
+             outline-none focus:outline-none focus:border-red-500" type="text" required placeholder="Votre Nom"> 
+            <br><br>
+             <input class="p-2 w-64 bg-stone-800 text-white border border-transparent
+             outline-none focus:outline-none focus:border-red-500" type="text" required placeholder="Votre Prenom">
+            <br><br>
+            <input class="p-2 w-64 bg-stone-800 text-white border border-transparent
+             outline-none focus:outline-none focus:border-red-500" type="email" required placeholder="Email@gmail.com">
+              <br><br>
+            <input class="p-2 w-64 bg-stone-800 text-white border border-transparent
+             outline-none focus:outline-none focus:border-red-500" type="password" required placeholder="Mot de passe">
+              <br><br>
+
+            <div class="flex justify-evenly">
+            <button class="p-1 bg-red-500 text-white hover:bg-red-600 text-center px-6 rounded-lg" type="submit">Envoyer</button>
+
+             <button class="p-1 bg-red-500 text-white hover:bg-red-600 text-center px-6 rounded-lg" type="reset">Reset</button>
+            </div>
+
+        </form>
+    </main>
+</body>
+</html>
